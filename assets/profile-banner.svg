@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+  <title id="title">João Martins — software developer</title>
+  <desc id="desc">Dark blue editorial banner with a geometric network and the words Build, Test, Ship.</desc>
+  <defs>
+    <linearGradient id="base" x2="1" y2="1">
+      <stop stop-color="#101b32"/>
+      <stop offset="1" stop-color="#172d50"/>
+    </linearGradient>
+    <linearGradient id="line" x2="1" y2="0">
+      <stop stop-color="#67aaf0" stop-opacity=".15"/>
+      <stop offset="1" stop-color="#8ed7e7" stop-opacity=".72"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#91b1d5" stroke-opacity=".09"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="320" rx="20" fill="url(#base)"/>
+  <rect width="1200" height="320" rx="20" fill="url(#grid)"/>
+  <path d="M805 230L894 142L987 180L1091 78M894 142L1035 70M987 180L1110 236" fill="none" stroke="url(#line)" stroke-width="2"/>
+  <circle cx="805" cy="230" r="7" fill="#86c6ed"/><circle cx="894" cy="142" r="7" fill="#86c6ed"/><circle cx="987" cy="180" r="7" fill="#86c6ed"/><circle cx="1091" cy="78" r="7" fill="#86c6ed"/><circle cx="1035" cy="70" r="5" fill="#86c6ed"/><circle cx="1110" cy="236" r="5" fill="#86c6ed"/>
+  <rect x="64" y="46" width="42" height="4" rx="2" fill="#87c8f1"/>
+  <text x="64" y="81" fill="#9eb8d3" font-family="Arial, Helvetica, sans-serif" font-size="16" letter-spacing="4">SOFTWARE ENGINEERING / PORTFOLIO</text>
+  <text x="58" y="174" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="75" font-weight="700" letter-spacing="-3">João Martins</text>
+  <text x="64" y="222" fill="#c5d8ea" font-family="Arial, Helvetica, sans-serif" font-size="23">Sistemas, dados e produtos digitais.</text>
+  <text x="64" y="274" fill="#88c9f0" font-family="Arial, Helvetica, sans-serif" font-size="15" letter-spacing="3">BUILD  /  TEST  /  SHIP</text>
+</svg>
