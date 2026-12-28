@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" role="img" aria-labelledby="t d">
+  <title id="t">João Martins: Software Engineering Intern at Fluxomind</title>
+  <desc id="d">Terminal-style banner. A prompt types: software engineering intern at Fluxomind; agentic AI development and full stack; TypeScript, Python and Java; cybersecurity and red team. A status panel reads: online, based in Sorocaba, Brazil, focus on software, AI and security, Top 10 at the UNICEF Youth Challenge Blockchain 2026.</desc>
+  <defs>
+    <clipPath id="frame"><rect width="1200" height="380" rx="12"/></clipPath>
+    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#ffffff" opacity=".028"/></pattern>
+    <linearGradient id="beam" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#b7ff31" stop-opacity="0"/><stop offset=".5" stop-color="#b7ff31" stop-opacity=".07"/><stop offset="1" stop-color="#b7ff31" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <style>
+    text{font-family:ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace;}
+    .dot{animation:pulse 1.8s ease-in-out infinite}
+    .cur{animation:blink 1s steps(1,end) infinite}
+    .beam{animation:sweep 7s linear infinite}
+    .row{animation:rise .5s ease-out both}
+    .rule{stroke-dasharray:560;animation:draw 1.1s ease-out .15s both}
+    @keyframes pulse{0%,100%{opacity:1}50%{opacity:.25}}
+    @keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}
+    @keyframes sweep{from{transform:translateY(-120px)}to{transform:translateY(380px)}}
+    @keyframes rise{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
+    @keyframes draw{from{stroke-dashoffset:560}to{stroke-dashoffset:0}}
+    @keyframes slot{0%,24.99%{opacity:1}25%,100%{opacity:0}}
+    .p0{animation:slot 16s linear 0s infinite}
+    .c0{animation:type0 16s linear 0s infinite}
+    @keyframes type0{0%{transform:translateX(0);animation-timing-function:steps(39,end)}8%{transform:translateX(561.6px)}19%{transform:translateX(561.6px);animation-timing-function:steps(39,end)}23.5%{transform:translateX(0)}100%{transform:translateX(0)}}
+    .p1{animation:slot 16s linear 4s infinite}
+    .c1{animation:type1 16s linear 4s infinite}
+    @keyframes type1{0%{transform:translateX(0);animation-timing-function:steps(35,end)}8%{transform:translateX(504.0px)}19%{transform:translateX(504.0px);animation-timing-function:steps(35,end)}23.5%{transform:translateX(0)}100%{transform:translateX(0)}}
+    .p2{animation:slot 16s linear 8s infinite}
+    .c2{animation:type2 16s linear 8s infinite}
+    @keyframes type2{0%{transform:translateX(0);animation-timing-function:steps(26,end)}8%{transform:translateX(374.4px)}19%{transform:translateX(374.4px);animation-timing-function:steps(26,end)}23.5%{transform:translateX(0)}100%{transform:translateX(0)}}
+    .p3{animation:slot 16s linear 12s infinite}
+    .c3{animation:type3 16s linear 12s infinite}
+    @keyframes type3{0%{transform:translateX(0);animation-timing-function:steps(24,end)}8%{transform:translateX(345.6px)}19%{transform:translateX(345.6px);animation-timing-function:steps(24,end)}23.5%{transform:translateX(0)}100%{transform:translateX(0)}}
+    @media (prefers-reduced-motion: reduce){
+      .dot,.cur,.row,.rule,.ph,.cv{animation:none}
+      .beam{display:none}
+    }
+  </style>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="380" fill="#050505"/>
+
+    <!-- barra superior -->
+    <text x="40" y="37" font-size="20" font-weight="700" fill="#d6d6cd">JM<tspan fill="#b7ff31">/</tspan></text>
+    <text x="92" y="36" font-size="13" fill="#74746e" letter-spacing="2">PORTFOLIO_SYSTEM // PUBLIC ACCESS</text>
+    <circle class="dot" cx="1070" cy="31" r="5" fill="#b7ff31"/>
+    <text x="1086" y="36" font-size="13" fill="#b7ff31" letter-spacing="2">ONLINE</text>
+    <line x1="0" y1="58" x2="1200" y2="58" stroke="#252525"/>
+
+    <!-- nome -->
+    <text x="40" y="112" font-size="15" fill="#74746e">./whoami</text>
+    <text x="38" y="196" font-size="78" font-weight="700" fill="#d6d6cd" textLength="561.6" lengthAdjust="spacing">JOÃO <tspan fill="#b7ff31">MARTINS</tspan></text>
+    <line class="rule" x1="40" y1="218" x2="600" y2="218" stroke="#b7ff31" stroke-width="2"/>
+
+    <!-- linha digitada -->
+    <text x="40" y="262" font-size="24" font-weight="700" fill="#b7ff31">&gt;</text>
+    <g class="ph p0">
+      <text x="74" y="262" font-size="24" fill="#d6d6cd" textLength="561.6" lengthAdjust="spacing">software engineering intern @ fluxomind</text>
+      <g class="cv c0" transform="translate(561.6 0)">
+        <rect x="74" y="238" width="591.6" height="34" fill="#050505"/>
+        <rect class="cur" x="76" y="241" width="13" height="27" fill="#b7ff31"/>
+      </g>
+    </g>
+    <g class="ph p1" opacity="0">
+      <text x="74" y="262" font-size="24" fill="#d6d6cd" textLength="504.0" lengthAdjust="spacing">agentic ai development · full stack</text>
+      <g class="cv c1" transform="translate(504.0 0)">
+        <rect x="74" y="238" width="591.6" height="34" fill="#050505"/>
+        <rect class="cur" x="76" y="241" width="13" height="27" fill="#b7ff31"/>
+      </g>
+    </g>
+    <g class="ph p2" opacity="0">
+      <text x="74" y="262" font-size="24" fill="#d6d6cd" textLength="374.4" lengthAdjust="spacing">typescript · python · java</text>
+      <g class="cv c2" transform="translate(374.4 0)">
+        <rect x="74" y="238" width="591.6" height="34" fill="#050505"/>
+        <rect class="cur" x="76" y="241" width="13" height="27" fill="#b7ff31"/>
+      </g>
+    </g>
+    <g class="ph p3" opacity="0">
+      <text x="74" y="262" font-size="24" fill="#d6d6cd" textLength="345.6" lengthAdjust="spacing">cybersecurity / red team</text>
+      <g class="cv c3" transform="translate(345.6 0)">
+        <rect x="74" y="238" width="591.6" height="34" fill="#050505"/>
+        <rect class="cur" x="76" y="241" width="13" height="27" fill="#b7ff31"/>
+      </g>
+    </g>
+
+    <text x="40" y="332" font-size="14" fill="#74746e" letter-spacing="1">BUILD / TEST / SHIP  ·  portfolio.martinshome.tech</text>
+
+    <!-- painel -->
+    <rect x="740" y="88" width="420" height="248" fill="#0a0a0a" stroke="#252525"/>
+    <text x="762" y="118" font-size="13" fill="#74746e" letter-spacing="2">SYSTEM.STATUS</text>
+    <circle class="dot" cx="1136" cy="113" r="4" fill="#b7ff31"/>
+    <line x1="740" y1="130" x2="1160" y2="130" stroke="#252525"/>
+      <g class="row" style="animation-delay:0.35s">
+        <text x="762" y="152" font-size="14" fill="#74746e" textLength="67.2" lengthAdjust="spacing">[STATUS]</text>
+        <text x="866" y="152" font-size="14" fill="#b7ff31" textLength="50.4" lengthAdjust="spacing">ONLINE</text>
+        <line x1="762" y1="164" x2="1142" y2="164" stroke="#252525"/>
+      </g>
+      <g class="row" style="animation-delay:0.53s">
+        <text x="762" y="186" font-size="14" fill="#74746e" textLength="50.4" lengthAdjust="spacing">[BASE]</text>
+        <text x="866" y="186" font-size="14" fill="#d6d6cd" textLength="109.2" lengthAdjust="spacing">SOROCABA / BR</text>
+        <line x1="762" y1="198" x2="1142" y2="198" stroke="#252525"/>
+      </g>
+      <g class="row" style="animation-delay:0.71s">
+        <text x="762" y="220" font-size="14" fill="#74746e" textLength="50.4" lengthAdjust="spacing">[ROLE]</text>
+        <text x="866" y="220" font-size="14" fill="#d6d6cd" textLength="184.8" lengthAdjust="spacing">SWE INTERN @ FLUXOMIND</text>
+        <line x1="762" y1="232" x2="1142" y2="232" stroke="#252525"/>
+      </g>
+      <g class="row" style="animation-delay:0.89s">
+        <text x="762" y="254" font-size="14" fill="#74746e" textLength="58.8" lengthAdjust="spacing">[FOCUS]</text>
+        <text x="866" y="254" font-size="14" fill="#d6d6cd" textLength="201.6" lengthAdjust="spacing">SOFTWARE / AI / SECURITY</text>
+        <line x1="762" y1="266" x2="1142" y2="266" stroke="#252525"/>
+      </g>
+      <g class="row" style="animation-delay:1.07s">
+        <text x="762" y="288" font-size="14" fill="#74746e" textLength="58.8" lengthAdjust="spacing">[AWARD]</text>
+        <text x="866" y="288" font-size="14" fill="#d6d6cd" textLength="260.4" lengthAdjust="spacing">UNICEF YOUTH CHALLENGE / TOP 10</text>
+        <line x1="762" y1="300" x2="1142" y2="300" stroke="#252525"/>
+      </g>
+
+    <!-- efeito de tela -->
+    <rect class="beam" width="1200" height="120" fill="url(#beam)"/>
+    <rect width="1200" height="380" fill="url(#scan)"/>
+  </g>
+  <rect x=".5" y=".5" width="1199" height="379" rx="12" fill="none" stroke="#252525"/>
+</svg>
